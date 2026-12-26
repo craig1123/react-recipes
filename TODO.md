@@ -3,7 +3,6 @@
 ## New Hooks
 
 - usePortal
-- useForceUpdate
 
 #### Browser APIs
 
